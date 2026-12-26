@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Esroşum 💜</title>
+<style>
+:root{--purple:#8e44ff;--deep:#160c2e;--pink:#e7baff;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--white);background:radial-gradient(ellipse at top,#52218b 0%,#24103e 45%,#10081e 100%);overflow-x:hidden}
+#intro{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;background:linear-gradient(135deg,#5e22a5,#a36bff,#3b176b);transition:opacity .8s,visibility .8s}
+#intro.hide{opacity:0;visibility:hidden}
+.intro-inner{text-align:center;animation:float 3s ease-in-out infinite}
+.intro-heart{font-size:clamp(70px,18vw,130px);filter:drop-shadow(0 0 30px #f4cfff);animation:pulse 1.4s infinite}
+.intro-inner h1{font-size:clamp(22px,6vw,42px);margin:12px 0;color:white}
+.intro-inner p{opacity:.85;letter-spacing:2px}
+main{max-width:1100px;margin:auto;padding:22px}
+header{text-align:center;padding:26px 0 18px}
+h1{font-size:clamp(30px,7vw,58px);margin:0;text-shadow:0 5px 22px #bd83ff}
+.subtitle{color:#e6ccff;font-size:16px;margin-top:10px}
+.music-btn{border:1px solid #e7c8ff;background:linear-gradient(135deg,#a65cff,#702bd1);color:white;border-radius:50px;padding:13px 24px;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 8px 25px #0005;transition:transform .2s}
+.music-btn:hover{transform:translateY(-3px) scale(1.03)}
+.letter{position:relative;margin:24px auto 42px;padding:clamp(22px,5vw,42px);max-width:900px;border:1px solid #d9b2ff66;border-radius:26px;background:linear-gradient(145deg,#ffffff19,#8d4bca20);box-shadow:0 25px 60px #0005,inset 0 1px 0 #fff3;backdrop-filter:blur(12px);transform-style:preserve-3d}
+.letter:before{content:"💜";position:absolute;right:20px;top:-25px;font-size:42px;filter:drop-shadow(0 8px 12px #0005);animation:float 3s infinite}
+.letter p{font-size:clamp(17px,3.6vw,23px);line-height:1.8;margin:0;text-align:center;color:#fff}
+.section-title{text-align:center;font-size:clamp(24px,5vw,38px);margin:50px 0 25px;color:#f0d9ff}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px;perspective:1000px}
+.card{position:relative;padding:12px;border-radius:22px;background:linear-gradient(145deg,#ffffff30,#6b2cae30);border:1px solid #e5c5ff55;box-shadow:0 18px 35px #0005;transform-style:preserve-3d;transition:transform .35s,box-shadow .35s;overflow:hidden}
+.card:hover{transform:translateY(-8px) rotateX(2deg) rotateY(-2deg);box-shadow:0 28px 48px #0007}
+.card img{width:100%;height:360px;object-fit:cover;border-radius:15px;display:block;box-shadow:0 10px 24px #0004}
+.caption{text-align:center;padding:15px 8px 8px;font-size:18px;font-weight:650;color:#f3ddff}
+.caption small{display:block;font-size:13px;font-weight:400;color:#d7b9f6;margin-top:5px}
+.closing{text-align:center;margin:55px 0 25px;font-size:clamp(22px,5vw,38px);font-weight:800;color:#f0d5ff;text-shadow:0 0 20px #bd76ff}
+footer{text-align:center;padding:20px 0 35px;color:#cba7ef;font-size:13px}
+.heart{position:fixed;bottom:-40px;z-index:0;pointer-events:none;color:#d7a4ff;text-shadow:0 0 12px #a85cff;animation:rise linear forwards}
+main{position:relative;z-index:1}
+@keyframes pulse{50%{transform:scale(1.13)}}
+@keyframes float{50%{transform:translateY(-9px)}}
+@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(max-width:520px){main{padding:15px}.card img{height:300px}.letter{margin-top:15px}}
+</style>
+</head>
+<body>
+<div id="intro">
+ <div class="intro-inner">
+  <div class="intro-heart">💜</div>
+  <h1>Sana küçük bir sürpriz…</h1>
+  <p>3 saniye sonra başlıyor</p>
+ </div>
+</div>
+<main>
+<header>
+ <h1>esroşum💜</h1>
+ <p class="subtitle">İyi ki varsın, iyi ki benim kardeşimsin 🫂</p>
+ <button class="music-btn" id="musicBtn">▶ Müziği Başlat</button>
+</header>
+<audio id="song" src="assets/song.mp3" preload="auto" loop></audio>
+<section class="letter">
+ <p>benim canım kardeşim herşeyim varlığın benim en büyük hazinem seni çok seviyorum beraber gülelim beraber aglayalim ama hep beraber olalım iykilerimin en iyisi en kymetlisisin iyki sen bebeğimm😍🫶🏻🤍🫂💋</p>
+</section>
+<h2 class="section-title">İkimiz ve Anılarımız ✨</h2>
+<section class="gallery">
+ <article class="card"><img src="assets/photo1.jpg" alt="Birlikte güzel bir anımız"><div class="caption">İkimiz ve anılarımız 💕<small>Yan yana olunca her şey güzel.</small></div></article>
+ <article class="card"><img src="assets/photo2.jpg" alt="Sarılıp gülümsediğimiz an"><div class="caption">Sıcacık sarılmalar 🫂<small>Her zaman birbirimizin yanında.</small></div></article>
+ <article class="card"><img src="assets/photo3.jpg" alt="Birlikte dışarıda"><div class="caption">Güzel günlerimiz 🌸<small>Biriktirdiğimiz mutluluklar.</small></div></article>
+ <article class="card"><img src="assets/photo4.jpg" alt="Birlikte oturduğumuz fotoğraf"><div class="caption">En kıymetli anlar 💜<small>Bir fotoğraf, bin güzel hatıra.</small></div></article>
+ <article class="card"><img src="assets/photo5.jpg" alt="Kardeşçe güzel bir poz"><div class="caption">Kardeşlik başka bir şey 🥹<small>İyi ki hayatımdasın.</small></div></article>
+ <article class="card"><img src="assets/photo6.jpg" alt="Birlikte şakalaştığımız an"><div class="caption">Bitmeyen şakalarımız 😘<small>Beraber gülelim, beraber büyüyelim.</small></div></article>
+</section>
+<div class="closing">Seni çok seviyorum bebeğim 💜🫶🏻</div>
+<p>YAPIMCI • Merve Sude</p>
+<footer>Bu sayfa sana, güzel kardeşime özel hazırlandı. 🤍</footer>
+</main>
+<script>
+const intro=document.getElementById('intro'), song=document.getElementById('song'), btn=document.getElementById('musicBtn');
+setTimeout(()=>intro.classList.add('hide'),3000);
+btn.addEventListener('click',async()=>{
+ if(song.paused){try{await song.play();btn.textContent='❚❚ Müziği Duraklat';}catch(e){btn.textContent='▶ Tekrar Müziği Başlat';}}
+ else{song.pause();btn.textContent='▶ Müziği Başlat';}
+});
+function heart(){
+ const h=document.createElement('span');h.className='heart';h.textContent=['💜','♡','💗'][Math.floor(Math.random()*3)];
+ h.style.left=Math.random()*100+'vw';h.style.fontSize=(14+Math.random()*24)+'px';h.style.animationDuration=(5+Math.random()*6)+'s';
+ document.body.appendChild(h);setTimeout(()=>h.remove(),11000);
+}
+setInterval(heart,650);
+</script>
+</body>
+</html>
